@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy · rclone</title><link rel="stylesheet" href="style.css"></head>
+<body><header><a class="brand" href="./">rclone</a><a href="./">Home</a></header>
+<main><small>Personal desktop tools</small><h1>Privacy policy</h1>
+<p>This policy covers the personal Google OAuth project named “rclone” and its two local clients. It does not cover the upstream rclone project.</p>
+<h2>Google Drive</h2>
+<p>Rclone uses Drive access to list and compare file names, sizes, timestamps and checksums, and to read, upload, update or delete files for the book library mirror. Drive permission can extend beyond the folder selected for sync. The configured job targets only the destination book folder. Local sync logs may contain file names and errors.</p>
+<h2>Google Calendar</h2>
+<p>Read-only access permits viewing calendars accessible to the account. The notifier requests the primary calendar’s upcoming events, including titles, identifiers, start times, time zones, event and attendance status, and reminder settings. It uses these to schedule alerts, skip declined or cancelled events and avoid duplicate notifications. Titles and times may appear in desktop notification history.</p>
+<h2>Storage and retention</h2>
+<p>OAuth credentials stay in local account files protected by operating system permissions. The notifier replaces its local reminder cache on successful sync, looking ahead 29 days. A local record of hashed reminder identifiers and times prevents duplicates. Cached data and logs may remain until replaced or deleted. Drive copies remain until removed by sync or by the owner.</p>
+<h2>Sharing and use</h2>
+<p>The tools communicate with Google to authorize access and perform the functions described above. No Google user data is sent to this website, sold, shared with advertisers or used to train AI models. Use and transfer of data received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+<p>This static site uses no analytics or sign-in cookies of its own. GitHub Pages may process connection data under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<h2>Revoke access and delete data</h2>
+<p>Stop the local jobs and remove the connection in <a href="https://myaccount.google.com/connections">Google Account settings</a>. Removing the project connection may affect both tools. Delete the local client credentials, reminder cache, logs and notification history separately. Revocation does not delete files in Drive.</p>
+<h2>Contact</h2><p>For privacy questions, use the support address shown on the Google consent screen. Do not post credentials or personal data in public issues.</p></main>
+<footer><a href="./">Back to rclone</a><a href="https://github.com/th8tisme">Maintainer on GitHub ↗</a></footer></body></html>
